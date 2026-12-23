@@ -9,3 +9,7 @@
 ## Arithmetic check
 
 Run `python -I check_sharp.py` with Python 3 and assertions enabled. It checks the rational scalar inequalities used in the high-dimensional Minkowski-sum argument. It does not check the geometric deductions, the stochastic proof, or the cited preprints. No publication-priority claim is made.
+
+## Matrix Mahler for cube projections (proof draft)
+
+[The matrix note](matrix-projections/mahler-lift.md) concerns hyperplane projections of a cube (at most one extra generator) and their polars. It is not a proof of the general matrix conjecture. The recorded exact polynomial check certified both inequalities in 34.4 seconds; it does not verify the analytic reduction. Boundary cases with zero kernel coordinates use the cited external scalar Mahler theorem and equality classification, which have not been independently reviewed here. Reproduce the polynomial check with python matrix-projections/mahler-lift-all.py.
